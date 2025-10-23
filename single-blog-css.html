@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penerapan CSS Grid Untuk Tugas Mata Kuliah Pemrograman Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1 class="logo">Siti<span>Triyana</span></h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="https://mail.google.com/mail/?view=cm&to=sititriyana5@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== SINGLE BLOG CONTENT ===== -->
+  <main class="blog-page">
+    <h2 class="post-title">Penerapan CSS Grid Untuk Tugas Mata Kuliah Pemrograman Web</h2>
+    <p class="meta">Dipublikasikan pada 09 Oktober 2025 | oleh Siti Triyana</p>
+
+    <figure class="post-hero">
+      <img src="img/kartu.png" 
+           alt="Ilustrasi CSS Grid untuk website"
+           style="width:100%; border-radius:10px; margin:20px 0;">
+    </figure>
+  
+    <p>CSS Grid adalah salah satu fitur modern dalam CSS yang sangat membantu dalam membuat layout halaman web yang fleksibel dan mudah diatur. 
+    Dalam tugas mata kuliah Pemrograman Web, saya menerapkan CSS Grid untuk membuat kartu profil pribadi yang rapi dan responsif.</p>
+  
+    <p>Dengan CSS Grid, kita bisa mengatur baris dan kolom hanya dengan beberapa baris kode. Misalnya, struktur kartu profil bisa dibuat seperti ini:</p>
+
+    <pre style="background:#f5f5f5; padding:15px; border-radius:8px; overflow-x:auto;">
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  align-items: center;
+}
+    </pre>
+  
+    <p>Struktur di atas akan membagi area menjadi dua kolom: kolom pertama untuk foto profil, dan kolom kedua untuk informasi pengguna. 
+    Dengan menambahkan properti <code>gap</code>, kita bisa memberi jarak antar elemen agar tampil lebih rapi.</p>
+  
+    <p>Selain itu, CSS Grid juga memungkinkan kita membuat tampilan yang responsif dengan sangat mudah. 
+    Misalnya, di layar kecil kita bisa ubah tata letak menjadi satu kolom saja:</p>
+
+    <pre style="background:#f5f5f5; padding:15px; border-radius:8px; overflow-x:auto;">
+@media (max-width: 768px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+    </pre>
+
+    <p>Dengan pendekatan ini, desain web tetap terlihat menarik dan profesional di semua perangkat, baik desktop maupun smartphone.</p>
+    <p>
+        Salah satu contoh kartu profil: 
+        <a href="https://sttryanaa.github.io/kartu-nama/" target="_blank" rel="noopener noreferrer">
+        Kartu Profil Saya.
+        </a>
+      </p>
+
+    <!-- ===== RELATED POSTS ===== -->
+    <section class="related-posts">
+      <h3>Baca Juga</h3>
+      <ul>
+        <li><a href="single-blog-artikel.html">Membuat Website Artikel Responsif dengan CSS</a></li>
+        <li><a href="single-blog-tips.html">Tips Manajemen Waktu untuk Mahasiswa</a></li>
+      </ul>
+    </section>
+  </main>  
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="socials">
+      <a href="https://instagram.com/annacnie/">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      </a>
+      <a href="https://github.com/sttryanaa/">
+        <img src="img/git.jpeg" alt="GitHub">
+      </a>
+    </div>
+    <p>Copyright ©2025 All rights reserved</p>
+  </footer>
+</body>
+</html>

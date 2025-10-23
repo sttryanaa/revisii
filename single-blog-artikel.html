@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membuat Website Artikel Responsif </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1 class="logo">Siti<span>Triyana</span></h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="https://mail.google.com/mail/?view=cm&to=sititriyana5@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== SINGLE BLOG CONTENT ===== -->
+  <main class="blog-page">
+    <h2 class="post-title">Membuat Website Artikel Responsif dengan CSS</h2>
+    <p class="meta">Dipublikasikan pada 01 Oktober 2025 | oleh Siti Triyana</p>
+
+    <figure class="post-hero">
+      <img src="img/responsif.jpeg" 
+           alt="Ilustrasi pembuatan website responsif"
+           style="width:100%; border-radius:10px; margin:20px 0;">
+    </figure>
+  
+    <p>Website responsif adalah situs yang dapat menyesuaikan tampilannya dengan ukuran layar pengguna, baik di desktop, tablet, maupun smartphone. 
+    Konsep ini penting agar pengalaman pengguna tetap nyaman tanpa harus melakukan zoom atau scroll horizontal.</p>
+  
+    <p>Untuk membuat website responsif, kamu bisa menggunakan tag semantik HTML5 seperti <code>&lt;header&gt;</code>, <code>&lt;section&gt;</code>, dan <code>&lt;article&gt;</code> 
+    agar struktur halaman lebih jelas dan mudah dibaca oleh mesin pencari. 
+    Selain itu, gunakan unit fleksibel seperti <code>%</code>, <code>vw</code>, dan <code>em</code> agar elemen dapat menyesuaikan ukuran layar secara otomatis.</p>
+  
+    <p>Teknik modern seperti <strong>CSS Flexbox</strong> dan <strong>CSS Grid</strong> juga membantu dalam mengatur tata letak elemen secara responsif tanpa menggunakan float atau positioning yang kompleks.</p>
+
+    <p>Jangan lupa tambahkan media query seperti berikut untuk mengatur tampilan di berbagai ukuran layar:</p>
+
+    <pre style="background:#f5f5f5; padding:15px; border-radius:8px; overflow-x:auto;">
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
+    </pre>
+  
+    <p>Dengan menerapkan prinsip-prinsip di atas, kamu bisa membuat website yang tidak hanya menarik, tapi juga fungsional di berbagai perangkat.</p>
+
+    <!-- ===== RELATED POSTS ===== -->
+    <section class="related-posts">
+      <h3>Baca Juga</h3>
+      <ul>
+        <li><a href="single-blog-css.html">Penerapan CSS Grid untuk Kartu Profil</a></li>
+        <li><a href="single-blog-tips.html">Tips Manajemen Waktu untuk Mahasiswa</a></li>
+      </ul>
+    </section>
+  </main>  
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="socials">
+      <a href="https://instagram.com/annacnie/">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      </a>
+      <a href="https://github.com/sttryanaa/">
+        <img src="img/git.jpeg" alt="GitHub">
+      </a>
+    </div>
+    <p>Copyright ©2025 All rights reserved</p>
+  </footer>
+</body>
+</html>
